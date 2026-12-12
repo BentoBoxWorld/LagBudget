@@ -1,0 +1,27 @@
+###########################################################################################
+# Ceci est un fichier YML. Fais attention en le modifiant. Vérifie tes modifications      #
+# dans un validateur YAML comme celui de http://yaml-online-parser.appspot.com            #
+###########################################################################################
+
+lagbudget:
+  admin:
+    main:
+      description: "affiche quelles îles utilisent le plus de ressources serveur (comme top)"
+      parameters: ""
+    top:
+      description: "affiche les îles qui ont le score de lag le plus élevé"
+      parameters: "[count]"
+      header: "<green>Top [count] des îles par score de lag <gray>(budget [budget])"
+      line: "<yellow>[rank]. <white>[name] <gray>- <yellow>[score]<gray>/[budget] <dark_gray>[top]"
+      over: "<red>*"
+      none: "<red>Aucune île mesurée pour l'instant. La première mesure a lieu [interval] secondes après le démarrage."
+    info:
+      description: "affiche le détail du score de lag de l'île d'un joueur"
+      parameters: "<joueur>"
+      header: "<green>Score de lag pour <white>[name]<green> : <yellow>[score]<gray>/[budget]"
+      over: "<red>Cette île dépasse le budget. Les apparitions de mobs y sont annulées."
+      line: "<gray> - <white>[key] <gray>x[count] <gray>= <yellow>[score]"
+      none: "<red>Aucune mesure pour cette île pour l'instant. Ses chunks ne sont peut-être pas chargés."
+    reload:
+      description: "recharge la configuration de LagBudget"
+      done: "<green>Configuration de LagBudget rechargée."
