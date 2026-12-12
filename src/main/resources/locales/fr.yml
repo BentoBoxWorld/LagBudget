@@ -1,0 +1,27 @@
+###########################################################################################
+# This is a YML file. Be careful when editing. Check your edits in a YAML checker like    #
+# the one at http://yaml-online-parser.appspot.com                                        #
+###########################################################################################
+
+lagbudget:
+  admin:
+    main:
+      description: "affiche quelles îles utilisent le plus de ressources serveur (identique à top)"
+      parameters: ""
+    top:
+      description: "affiche les îles avec le plus haut score de lag"
+      parameters: "[count]"
+      header: "<green>Top [count] îles par score de lag <gray>(budget [budget])"
+      line: "<yellow>[rank]. <white>[name] <gray>- <yellow>[score]<gray>/[budget] <dark_gray>[top]"
+      over: "<red>*"
+      none: "<red>Aucun exemple encore. Le premier passage d'échantillonnage s'exécute [interval] secondes après le démarrage."
+    info:
+      description: "affiche la répartition du score de lag pour l'île d'un joueur"
+      parameters: "<player>"
+      header: "<green>Score de lag pour <white>[name]<green> : <yellow>[score]<gray>/[budget]"
+      over: "<red>Cette île dépasse le budget. Les spawns y sont supprimés."
+      line: "<gray> - <white>[key] <gray>x[count] <gray>= <yellow>[score]"
+      none: "<red>Aucun exemple pour cette île. Ses chunks n'ont peut-être pas été chargés."
+    reload:
+      description: "recharge la configuration LagBudget"
+      done: "<green>Configuration LagBudget rechargée."
